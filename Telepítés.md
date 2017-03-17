@@ -13,4 +13,22 @@ _A telepítő scriptet nem kell előre letölteni. Az alaprendszer telepítése 
 
 # Telepítés menete
 
+## Alaprendszer telepítése
+
+Telepítse fel az alaprendszert a következő beállításokkal: <br>
+
+
+## Telepítő scriptek letöltése és telepítéshez előkészítése
+
+Indítsa el a telepített rendszert és jelentkezzen be az **rgazda** felhasználóval!
+
+Gépelje be a következő parancsot a telepítőscriptek legfrissebb változatának letöltéséhez:
+
+`wget http://www.edutech.hu/ub2untu/installscript.tar`
+
+A scriptek letöltésre kerülnek az **rgazda** felhasználó mappájába (/home/rgazda)<br>
+
+A telepítő kicsomagolásához gépelje be a következő parancsot:
+
+`tar -xf installscript.tar`
 
