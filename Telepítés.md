@@ -32,3 +32,10 @@ A telepítő kicsomagolásához gépelje be a következő parancsot:
 
 `tar -xf installscript.tar`
 
+A telepítés indításához futtassa a következő parancsot:
+
+`sudo ./install.sh`
+
+_Adja meg az **rgazda** felhasználó jelszavát!_
+
+
