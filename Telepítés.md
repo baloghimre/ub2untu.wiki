@@ -17,6 +17,8 @@ _A telepítő scriptet nem kell előre letölteni. Az alaprendszer telepítése 
 
 Telepítse fel az alaprendszert a következő beállításokkal: <br>
 
+### Partícionálási javaslat
+
 
 ## Telepítő scriptek letöltése és telepítéshez előkészítése
 
