@@ -36,6 +36,10 @@ A telepítő kicsomagolásához gépelje be a következő parancsot:
 
 ## uB2untu telepítése
 
+A scriptek futtatásához adjon végrehajtási jogot a következő fájloknak:
+
+`chmod +x install.sh update.sh programs.sh `
+
 A telepítés indításához futtassa a következő parancsot:
 
 `sudo ./install.sh`
