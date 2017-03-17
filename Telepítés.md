@@ -40,6 +40,10 @@ A scriptek futtatásához adjon végrehajtási jogot a következő fájloknak:
 
 `chmod +x install.sh update.sh programs.sh `
 
+_vagy_
+
+`chmod +x *.sh`
+
 A telepítés indításához futtassa a következő parancsot:
 
 `sudo ./install.sh`
