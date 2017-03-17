@@ -32,6 +32,8 @@ A telepítő kicsomagolásához gépelje be a következő parancsot:
 
 `tar -xf installscript.tar`
 
+## uB2untu telepítése
+
 A telepítés indításához futtassa a következő parancsot:
 
 `sudo ./install.sh`
