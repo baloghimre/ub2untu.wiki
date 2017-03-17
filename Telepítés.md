@@ -1,0 +1,2 @@
+# Operációs rendszer telepítése
+
